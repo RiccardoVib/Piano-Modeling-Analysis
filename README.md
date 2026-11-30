@@ -36,3 +36,16 @@ cd ./src/
 python starter.py --type 'Single' 
 ```
 
+# Bibtex
+
+If you use the code included in this repository or any part of it, please acknowledge its authors by adding a reference to these publications:
+
+```
+@inproceedings{simionato2024physics,
+      author={Simionato, R. and Fasciani, S},
+      title={A Comparative Computational Approach to Piano Modeling Analysis},
+      booktitle = {Proceedings of the 20st Sound and Music Computing Conference},
+	    year = {2023},
+      address = {Stockholm, Sweden},
+}
+```
